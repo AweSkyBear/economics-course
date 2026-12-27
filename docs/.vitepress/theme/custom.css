@@ -1,0 +1,47 @@
+:root {
+  --vp-c-brand-1: #0f766e;
+  --vp-c-brand-2: #0d9488;
+  --vp-c-brand-3: #14b8a6;
+  --vp-c-brand-soft: rgba(20, 184, 166, 0.12);
+  --on-brand: #ffffff;
+  --vp-button-brand-bg: #0f766e;
+  --vp-button-brand-hover-bg: #115e59;
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #0f766e 20%, #ca8a04);
+  --vp-home-hero-image-background-image: linear-gradient(-45deg, #14b8a6 50%, #eab308 50%);
+  --vp-home-hero-image-filter: blur(56px);
+  /* chart series: validated default palette from the dataviz skill */
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --chart-grid: #e7e7e7;
+  --chart-axis: #c2c2c2;
+}
+.dark {
+  --vp-c-brand-1: #5eead4;
+  --vp-c-brand-2: #2dd4bf;
+  --vp-c-brand-3: #14b8a6;
+  --vp-c-brand-soft: rgba(45, 212, 191, 0.14);
+  --on-brand: #08201d;
+  --series-1: #338ced;
+  --series-2: #e76624;
+  --series-3: #00a888;
+  --chart-grid: #303030;
+  --chart-axis: #474747;
+}
+
+/* "Honest bit" callout: ::: info ⚖️ The honest bit */
+.custom-block.info {
+  border-color: #ca8a04;
+  background: rgba(202, 138, 4, 0.08);
+}
+
+.vp-doc table {
+  font-size: 14px;
+}
+
+/* The long site title must fit above the sidebar. */
+.VPNavBarTitle .title {
+  font-size: 14px;
+  letter-spacing: -0.01em;
+}
